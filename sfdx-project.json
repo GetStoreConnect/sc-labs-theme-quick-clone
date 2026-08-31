@@ -6,9 +6,11 @@
       "package": "Theme Quick Clone",
       "versionName": "ver 0.1",
       "versionNumber": "0.1.0.NEXT",
-      "versionDescription": "Fast in-org clone of a StoreConnect theme and all its children",
+      "versionDescription": "StoreConnect Labs: clone a StoreConnect theme and all its children in seconds.",
       "dependencies": [
-        { "package": "StoreConnect eCommerce@21.0.0-0" }
+        {
+          "package": "StoreConnect eCommerce@21.0.0-0"
+        }
       ]
     }
   ],
@@ -17,6 +19,7 @@
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "62.0",
   "packageAliases": {
-    "StoreConnect eCommerce@21.0.0-0": "04tRE000002mEXNYA2"
+    "StoreConnect eCommerce@21.0.0-0": "04tRE000002mEXNYA2",
+    "Theme Quick Clone": "0HoRE0000005Czp0AE"
   }
 }
