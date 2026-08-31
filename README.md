@@ -41,12 +41,22 @@ one, but it is a general-purpose theme clone.
 
 An unlocked package, so it installs by link and upgrades in place.
 
+**0.1.0-1** — `04tRE0000032LWTYA2`, built against StoreConnect 21.0.0, 94% Apex
+coverage.
+
 ```
-/packaging/installPackage.apexp?p0=<04t version id>
+https://login.salesforce.com/packaging/installPackage.apexp?p0=04tRE0000032LWTYA2
 ```
 
-> The install link is published on the [Releases](../../releases) page once a
-> version is promoted. See [Working on it](#working-on-it) to build one.
+Or:
+
+```bash
+sf package install --package 04tRE0000032LWTYA2 --target-org my-org --wait 20
+```
+
+> **This version is a Beta.** Beta versions install into scratch orgs and
+> sandboxes only. It has to be promoted before it will install into a
+> production org — see [Working on it](#working-on-it).
 
 ### Without the package
 
