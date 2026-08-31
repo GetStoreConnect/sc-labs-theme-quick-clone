@@ -54,9 +54,9 @@ Or:
 sf package install --package 04tRE0000032LWTYA2 --target-org my-org --wait 20
 ```
 
-> **This version is a Beta.** Beta versions install into scratch orgs and
-> sandboxes only. It has to be promoted before it will install into a
-> production org — see [Working on it](#working-on-it).
+Released, so it installs into production orgs as well as sandboxes and scratch
+orgs. Unlocked packages upgrade in place, so a later version installs over this
+one without uninstalling first.
 
 ### Without the package
 
