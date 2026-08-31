@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Source-deploy manifest, for installing without the package.
+  Deploy with RunSpecifiedTests, never RunLocalTests - the latter runs every
+  org-side test outside this project and fails on unrelated coverage.
+-->
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>ThemeQuickClone</members>
+        <members>ThemeQuickCloneController</members>
+        <members>ThemeQuickCloneControllerTest</members>
+        <members>ThemeQuickCloneTest</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>ThemeQuickCloneList</members>
+        <name>ApexPage</name>
+    </types>
+    <types>
+        <members>Theme_Quick_Clone</members>
+        <name>PermissionSet</name>
+    </types>
+    <version>62.0</version>
+</Package>

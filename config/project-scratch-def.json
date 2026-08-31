@@ -1,0 +1,9 @@
+{
+  "orgName": "Theme Quick Clone build",
+  "edition": "Developer",
+  "language": "en_US",
+  "settings": {
+    "lightningExperienceSettings": { "enableS1DesktopEnabled": true },
+    "mobileSettings": { "enableS1EncryptedStoragePref2": false }
+  }
+}

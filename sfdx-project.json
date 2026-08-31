@@ -1,0 +1,22 @@
+{
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true,
+      "package": "Theme Quick Clone",
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "versionDescription": "Fast in-org clone of a StoreConnect theme and all its children",
+      "dependencies": [
+        { "package": "StoreConnect eCommerce@21.0.0-0" }
+      ]
+    }
+  ],
+  "name": "sc-labs-theme-quick-clone",
+  "namespace": "",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "62.0",
+  "packageAliases": {
+    "StoreConnect eCommerce@21.0.0-0": "04tRE000002mEXNYA2"
+  }
+}

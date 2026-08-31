@@ -1,0 +1,7 @@
+# Never packaged - see unpackaged/README.md
+unpackaged/
+
+package.xml
+**/jsconfig.json
+**/.eslintrc.json
+**/lwc/.eslintrc.json
