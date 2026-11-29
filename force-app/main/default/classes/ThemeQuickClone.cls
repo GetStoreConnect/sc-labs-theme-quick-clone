@@ -172,6 +172,10 @@ public without sharing class ThemeQuickClone implements Queueable {
                 SObject c = t.newSObject();
                 for (String f : fields) c.put(f, row.get(f));
                 c.put('s_c__Theme_Id__c', newThemeId);
+                // The platform keeps one default locale across the whole org, not per
+                // theme: a clone inserted as default takes the flag off the source
+                // theme's locale, which then blocks the live theme's deploys.
+                c.put('s_c__Default__c', false);
                 clones.add(c);
             }
             insert clones;

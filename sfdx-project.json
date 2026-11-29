@@ -4,8 +4,8 @@
       "path": "force-app",
       "default": true,
       "package": "Theme Quick Clone",
-      "versionName": "ver 0.1",
-      "versionNumber": "0.1.0.NEXT",
+      "versionName": "ver 0.1.1",
+      "versionNumber": "0.1.1.NEXT",
       "versionDescription": "StoreConnect Labs: clone a StoreConnect theme and all its children in seconds.",
       "dependencies": [
         {

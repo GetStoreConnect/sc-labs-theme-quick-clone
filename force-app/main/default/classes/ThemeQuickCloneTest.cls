@@ -99,8 +99,11 @@ private class ThemeQuickCloneTest {
         System.assertEquals(1, [SELECT COUNT() FROM s_c__Theme_Asset__c    WHERE s_c__Theme_Id__c = :dest.Id], 'assets cloned');
 
         // Locale + its translations repointed to the NEW locale (grandchild).
-        List<s_c__Theme_Locale__c> destLocales = [SELECT Id FROM s_c__Theme_Locale__c WHERE s_c__Theme_Id__c = :dest.Id];
+        List<s_c__Theme_Locale__c> destLocales = [SELECT Id, s_c__Default__c FROM s_c__Theme_Locale__c WHERE s_c__Theme_Id__c = :dest.Id];
         System.assertEquals(1, destLocales.size(), 'locale cloned');
+        System.assertEquals(false, destLocales[0].s_c__Default__c, 'a clone never takes the default-locale flag');
+        System.assertEquals(true, [SELECT s_c__Default__c FROM s_c__Theme_Locale__c WHERE s_c__Theme_Id__c = :seed].s_c__Default__c,
+            'the source theme keeps its default locale');
         System.assertEquals(2, [SELECT COUNT() FROM s_c__Locale_Translation__c WHERE s_c__Theme_Locale_Id__c = :destLocales[0].Id],
             'translations should hang off the new locale, not the source locale');
     }
