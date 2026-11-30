@@ -161,6 +161,10 @@ code change.
 Children copied: theme variables, theme assets, theme locales, each locale's
 translations, and theme templates.
 
+Cloned locales are always inserted as non-default (from 0.1.1). StoreConnect keeps one
+default locale across the whole org, not one per theme, so a clone that took the flag
+would remove it from the source theme's locale. A preview theme does not need one.
+
 ## Limitations
 
 - **Runs `without sharing`** so an admin clone copies every child regardless of
