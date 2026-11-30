@@ -41,17 +41,19 @@ one, but it is a general-purpose theme clone.
 
 An unlocked package, so it installs by link and upgrades in place.
 
-**0.1.0-1** — `04tRE0000032LWTYA2`, built against StoreConnect 21.0.0, 94% Apex
-coverage.
+**0.1.1-1** — `04tRE000003FgYHYA0`, built against StoreConnect 21.0.0, 94% Apex
+coverage. Cloned locales are now inserted as non-default (see
+[What gets copied](#what-gets-copied)). It installs over 0.1.0-1
+(`04tRE0000032LWTYA2`).
 
 ```
-https://login.salesforce.com/packaging/installPackage.apexp?p0=04tRE0000032LWTYA2
+https://login.salesforce.com/packaging/installPackage.apexp?p0=04tRE000003FgYHYA0
 ```
 
 Or:
 
 ```bash
-sf package install --package 04tRE0000032LWTYA2 --target-org my-org --wait 20
+sf package install --package 04tRE000003FgYHYA0 --target-org my-org --wait 20
 ```
 
 Released, so it installs into production orgs as well as sandboxes and scratch
